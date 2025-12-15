@@ -88,13 +88,13 @@
     "chokidar-cli": "^3.0.0",
     "convex": "^1.28.0",
     "convex-helpers": "^0.1.104",
-    "convex-test": "^0.0.38",
+    "convex-test": "^0.0.41",
     "cpy-cli": "^6.0.0",
     "lefthook": "^2.0.2",
     "react": "^19.2.0",
     "stripe": "^19.2.0",
     "typescript": "^5.9.3",
-    "ultracite": "6.0.5",
+    "ultracite": "6.4.1",
     "vitest": "^4.0.5"
   },
   "peerDependencies": {
