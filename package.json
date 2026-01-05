@@ -88,7 +88,7 @@
     "chokidar-cli": "^3.0.0",
     "convex": "^1.28.0",
     "convex-helpers": "^0.1.104",
-    "convex-test": "^0.0.38",
+    "convex-test": "^0.0.41",
     "cpy-cli": "^6.0.0",
     "lefthook": "^2.0.2",
     "react": "^19.2.0",
